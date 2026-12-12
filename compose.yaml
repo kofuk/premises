@@ -81,7 +81,7 @@ services:
     read_only: true
 
   redis:
-    image: valkey/valkey:9.0.3@sha256:3b55fbaa0cd93cf0d9d961f405e4dfcc70efe325e2d84da207a0a8e6d8fde4f9
+    image: valkey/valkey:9.2.2@sha256:1789cb9924bde095461d6d1f4543deefa5929aaff7808a86f4b8f0f275a60b91
     healthcheck:
       test: ["CMD", "valkey-cli", "ping"]
       interval: 1s
