@@ -28,4 +28,4 @@ services:
       - 'mkdir -p /data/premises && exec rustfs'
 
   grafana-lgtm:
-    image: grafana/otel-lgtm:0.22.0@sha256:6903a4545a4005a5cada9d44055e96d612d465f7e6d942c272ecb20e6902dec0
+    image: grafana/otel-lgtm:0.44.0@sha256:9fe7517699e00adb1573b52f5c6217813b1360090629e1f115e2d9f5721a53a2
