@@ -27,7 +27,7 @@ RUN --mount=type=cache,target=/go/pkg/mod \
     cd /build/backend/ctrlplane/monolith && \
     CGO_ENABLED=0 go build -o /premises .
 
-FROM node:24.14.0@sha256:5a593d74b632d1c6f816457477b6819760e13624455d587eef0fa418c8d0777b AS frontend_build
+FROM node:24.24.0@sha256:94e2ee3f505eff24c7ce2b866a6df9285f9652c42c9beefd1070ec3effc13e1f AS frontend_build
 WORKDIR /build
 RUN corepack enable
 RUN --mount=type=cache,target=/root/.local/share/pnpm/store,sharing=locked \
