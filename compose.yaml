@@ -94,7 +94,7 @@ services:
         target: /data
 
   postgres:
-    image: postgres:18.3@sha256:7e32e9833a6fb1c92c32552794cb6ed569d51b445a54907d35fc112ef39684db
+    image: postgres:18.7@sha256:6ffe8a1f493d046f17c6ba72238347d9b9c63bf90d1dd385ecee394942eaf8bc
     environment:
       POSTGRES_USER: premises
       POSTGRES_DB: premises
